@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" contect="IE-edge">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Animated Portfolio websiwith html css js </title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <a href="#" class="logo">Portfolio.</a>
+
+        <nav class="navbar">
+            <a href="#home" style="--i:1;"class="active">Home</a>
+            <a href="#about" style="--i:2;">About</a>
+            <a href="#skills" style="--i:3;">Skills</a>
+            <a href="#portfolio" style="--i:4;">Portfolio</a>
+            <a href="#contact" style="--i:5;">Contact</a> 
+
+        </nav>
+    </header>
+    <section class="home">
+        <div class="home-content">
+            <h3>Hello,It's me</h3>
+            <h1>Abel S Paul</h1>
+            <h3>And I'm a <span class="multiple-text"> </span></h3>
+            <p>
+                I am studying 2nd year at christ university Bangalore and I am pursuing Btech in CSE (Data Science)
+            </p>
+            <div class="social-media">
+                <a href="#" style="--i:7;"><i class='bx bxl-facebook'></i></a>
+                <a href="https://x.com/abel_spaul?t=abSHOU2Gc0FHSi6QoV77lA&s=09" style="--i:8;"><i class='bx bxl-twitter' ></i></a>
+                <a href="https://www.instagram.com/abel_.paul_?igsh=MWR5dWF4anliOG4zNw==" style="--i:9;"><i class='bx bxl-instagram-alt' ></i></a>
+                <a href="https://www.linkedin.com/in/abel-s-paul-051796288?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" style="--i:10;"><i class='bx bxl-linkedin' ></i></a>
+            </div>
+            <a href="D:\resume.pdf" class="btn">Download CV</a>
+        </div>
+        <div class="home-img">
+            <img src="dp.jpg" alt="">
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="about-content">
+            <h2>About Me</h2>
+            <p>Hello, I'm Abel S Paul, a passionate CSE Student currently pursuing my third year in Btech in CSE (Data Science) at Christ University Bangalore. I love creating beautiful and functional web applications. Let's connect!</p>
+            <h3>Education</h3>
+            <ul>
+                <li>Btech in CSE (Data Science), Christ University Bangalore (2024 - Present)</li>
+                <li>completed my 12th Jyothi nikethan school Aleppey</li>
+            </ul>
+            <h3>Experience</h3>
+            <ul>
+                <li>Full Stack  Intern,Flying Spark pvt ltd,Kochi (April 2025 - May 2025)</li>
+            </ul>
+            <!--<h3>Skills</h3>
+            <ul>
+                <li>HTML, CSS, JavaScript</li>
+                <li>React, Vue.js</li>
+                <li>Git, GitHub</li>
+                <li>Responsive Design</li>
+            </ul>-->
+            <h3>Projects</h3>
+            <ul>
+                <li><strong>Project 1:</strong> A resonsive portfolio website.</li>
+                <li><strong>Project 2:</strong> A Medicine medicine rewcommendation system using python</li>
+                <!--<li><strong>Project 3:</strong> A responsive portfolio website.</li> -->        </ul>
+            <h3>Hobbies and Interests</h3>
+            <p>In my free time, I enjoy photography, hiking, and playing the guitar. I also love exploring new technologies and staying updated with the latest trends in web development.</p>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <div class="skills-content">
+            <h2>My Skills</h2>
+            <ul>
+                <li>HTML, CSS, JavaScript</li>
+                <li>Python</li>
+                <li>Java</li>
+                <li>c programming</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio">
+        <div class="portfolio-content">
+            <h2>My Portfolio</h2>
+            <div class="portfolio-items">
+                <div class="portfolio-item">
+                    <!--<img src="project1.jpg" alt="Project 1">-->
+                    <h3>Certificate 1</h3>
+                    <p>HTML CSS Bootcamp certificate</p>
+                </div>
+                <div class="portfolio-item">
+                    <!--<img src="project2.jpg" alt="Project 2">-->
+                    <h3>Certificate 2</h3>
+                    <p>Python certification from cisco</p>
+                </div>
+                <div class="portfolio-item">
+                    <!--<img src="project3.jpg" alt="Project 3">-->
+                    <h3>Certificate 3</h3>
+                    <p>Cyber security and ethical hacking certification</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="contact" class="contact">
+        <div class="contact-content">
+            <h2>Contact Me</h2>
+            <p>If you'd like to get in touch, feel free to send me a message:</p>
+            <form action="submit_form.php" method="POST">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required>
+                
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+                
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+                
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
